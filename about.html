@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Over • SlimmeGadgetGids</title>
+    <meta name="description" content="Over SlimmeGadgetGids en hoe AI content maakt"/>
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/scripts/config.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded",()=>{
+        const el = document.getElementById("site-title");
+        if(el) el.textContent = window.AISiteConfig.siteName || "SlimmeGadgetGids";
+        const tg = document.getElementById("site-tagline");
+        if(tg) tg.textContent = window.AISiteConfig.tagline || "";
+      });
+    </script>
+    <meta property="og:title" content="Over"/>
+    <meta property="og:description" content="Over SlimmeGadgetGids en hoe AI content maakt"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="/about.html"/>
+    <meta property="og:image" content="/assets/logo.svg"/>
+    <meta name="twitter:card" content="summary"/>
+    
+  </head>
+  <body class="bg-white text-gray-900">
+    
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex items-center gap-3">
+    <img src="/assets/logo.svg" alt="logo" class="w-8 h-8 rounded"/>
+    <a href="/" class="text-xl font-bold" id="site-title">SlimmeGadgetGids</a>
+    <p class="text-sm text-gray-500 hidden sm:block" id="site-tagline"></p>
+    <div class="ml-auto flex items-center gap-3">
+      <input id="site-search" placeholder="Zoek gidsen…" class="border rounded-xl px-3 py-1.5 text-sm w-48 sm:w-72"/>
+      <a href="/about.html" class="text-sm hover:underline">Over</a>
+    </div>
+  </div>
+</header>
+
+    <main class="max-w-3xl mx-auto px-4 pt-8">
+      <h1 class="text-3xl font-bold mb-4">Over deze site</h1>
+      <p>Deze website publiceert automatisch koopgidsen met behulp van AI. Artikelen worden samengesteld uit publieke specificaties, producttrends en redactierichtlijnen. We gebruiken affiliate links om de site te financieren.</p>
+      <h2 class="mt-6 font-semibold">Monetisatie</h2>
+      <ul class="list-disc pl-6">
+        <li>Affiliate programma's (Amazon, Bol.com, Coolblue).</li>
+        <li>Display advertenties (optioneel via AdSense).</li>
+      </ul>
+      <h2 class="mt-6 font-semibold">Transparantie</h2>
+      <p>Als je via onze links koopt, ontvangen we mogelijk een commissie. Jij betaalt niets extra.</p>
+    </main>
+    
+<footer class="border-t mt-16">
+  <div class="max-w-5xl mx-auto px-4 py-8 grid sm:grid-cols-3 gap-6 text-sm text-gray-600">
+    <div>
+      <div class="flex items-center gap-2">
+        <img src="/assets/logo.svg" class="w-6 h-6 rounded"/>
+        <span class="font-semibold" id="site-title">SlimmeGadgetGids</span>
+      </div>
+      <p class="mt-2">Dagelijks slimme koopgidsen voor tech & lifestyle. Geautomatiseerd met AI.</p>
+    </div>
+    <div>
+      <p class="font-semibold mb-2">Snel naar</p>
+      <ul class="space-y-1">
+        <li><a href="/index.html" class="hover:underline">Home</a></li>
+        <li><a href="/about.html" class="hover:underline">Over</a></li>
+        <li><a href="/privacy.html" class="hover:underline">Privacy</a></li>
+        <li><a href="/disclaimer.html" class="hover:underline">Disclaimer</a></li>
+        <li><a href="/sitemap.xml" class="hover:underline">Sitemap</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-semibold mb-2">Nieuwsbrief</p>
+      <form id="nl-form" class="flex gap-2" onsubmit="event.preventDefault(); alert('Dank je! Als je een endpoint toevoegt in config.js wordt dit echt verzonden.');">
+        <input type="email" required placeholder="jij@voorbeeld.com" class="border rounded-xl px-3 py-1.5 w-full"/>
+        <button class="border rounded-xl px-3 py-1.5">Inschrijven</button>
+      </form>
+    </div>
+  </div>
+  <div class="text-center text-xs text-gray-500 py-4">© 2025 SlimmeGadgetGids • Affiliate links aanwezig</div>
+</footer>
+<script src="/scripts/affiliate.js"></script>
+
+  </body>
+</html>
