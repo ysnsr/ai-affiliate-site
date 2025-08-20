@@ -1,7 +1,7 @@
 
 window.AISiteConfig = {
-  siteName: "SlimmeGadgetGids",
-  tagline: "Slimme koopgidsen voor tech & lifestyle",
+  siteName: "Gadgets4Life",
+  tagline: "De beste gadgets voor jouw lifestyle",
   baseUrl: "",
   affiliate: {
     amazonTag: "jouw-tag-21",
